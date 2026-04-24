@@ -1,0 +1,50 @@
+# Git 忽略文件配置
+# 前端项目
+businessCard/node_modules/
+businessCard/dist/
+businessCard/.hbuilderx/
+businessCard/unpackage/
+businessCard/.DS_Store
+
+# 后端项目
+backend/business-card/target/
+backend/business-card/*.jar
+backend/business-card/*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# 日志
+*.log
+logs/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 环境变量
+.env.local
+.env.*.local
+
+# 测试报告
+test-reports/
+coverage/
+
+# Docker
+*.pid
+
+# 临时文件
+*.tmp
+*.temp
+
+# Playwright 临时文件
+.playwright-mcp/
+
+# 特殊文件
+nul
+
